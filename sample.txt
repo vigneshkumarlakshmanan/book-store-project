@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 hello world remote
+=======
+hello world local
+>>>>>>> f98d18083ad3beed797fb403e83255610575e8e7
